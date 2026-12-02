@@ -1,0 +1,961 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="author" content="Spotlight (Khanare)">
+<meta name="description" content="Find your dream property with HomeEstate. Browse homes, apartments and land for sale or rent, compare property details and contact trusted real estate agents.">
+<meta name="keywords" content="real estate, property for sale, houses for rent, apartments, land, property listings, real estate agents, Spotlight Khanare">
+<meta name="theme-color" content="#1259a8">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="HomeEstate | Find Your Dream Property">
+<meta property="og:description" content="Buy, rent or sell properties with trusted real estate experts. Explore featured homes, apartments and land.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&auto=format&fit=crop&q=85">
+<meta property="og:url" content="https://your-username.github.io/homeestate-real-estate/">
+
+<link rel="canonical" href="https://your-username.github.io/homeestate-real-estate/">
+
+<title>HomeEstate | Find Your Dream Property</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900;1000&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+/* =========================================================
+   SPOTLIGHT KHANARE FOOTER BRANDING
+========================================================= */
+
+.spotlight-credit {
+    padding: 25px 15px;
+    margin-top: 25px;
+    border-top: 1px solid rgba(255,255,255,.15);
+    text-align: center;
+}
+
+.spotlight-credit p {
+    margin: 0;
+}
+
+.spotlight-intro {
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 2px;
+    opacity: .65;
+    margin-bottom: 8px !important;
+}
+
+.spotlight-brand {
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.spotlight-brand span {
+    color: #55a7ff;
+}
+
+.spotlight-tagline {
+    font-size: 11px;
+    margin-top: 8px !important;
+    opacity: .7;
+    letter-spacing: .5px;
+}
+
+.spotlight-credit a {
+    color: inherit;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.spotlight-credit a:hover {
+    color: #55a7ff;
+}
+
+.copyright {
+    text-align: center;
+    padding: 15px 0;
+}
+
+@media(max-width:576px) {
+    .spotlight-credit {
+        padding: 20px 10px;
+    }
+
+    .spotlight-brand {
+        font-size: 15px;
+    }
+
+    .spotlight-tagline {
+        font-size: 10px;
+    }
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "HomeEstate",
+  "description": "Property listing website for homes, apartments and land.",
+  "url": "https://your-username.github.io/homeestate-real-estate/",
+  "creator": {
+    "@type": "Organization",
+    "name": "Spotlight (Khanare)"
+  }
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topline">
+
+<div class="container d-flex justify-content-between">
+
+<span>
+<i class="fa-solid fa-location-dot"></i>
+Your trusted property marketplace
+</span>
+
+<span>
+Need assistance?
+<a href="https://wa.me/26658174686" target="_blank" rel="noopener">
+Talk to an advisor
+</a>
+</span>
+
+</div>
+
+</div>
+
+
+<!-- HEADER -->
+
+<header class="main-header">
+
+<nav class="navbar navbar-expand-lg">
+
+<div class="container">
+
+<a class="navbar-brand" href="#home">
+
+<span class="brand-icon">
+<i class="fa-solid fa-house-chimney"></i>
+</span>
+
+<span>
+Home<span>Estate</span>
+<small>FIND YOUR PLACE</small>
+</span>
+
+</a>
+
+<button
+class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navMain"
+aria-label="Toggle navigation">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navMain">
+
+<ul class="navbar-nav mx-auto">
+
+<li><a class="nav-link active" href="#home">Home</a></li>
+
+<li><a class="nav-link" href="#properties">Properties</a></li>
+
+<li><a class="nav-link" href="#services">Services</a></li>
+
+<li><a class="nav-link" href="#agents">Agents</a></li>
+
+<li><a class="nav-link" href="#about">About</a></li>
+
+<li><a class="nav-link" href="#footer">Contact</a></li>
+
+</ul>
+
+<div class="nav-tools">
+
+<button class="icon-btn" id="savedButton" aria-label="Saved properties">
+
+<i class="fa-regular fa-heart"></i>
+
+<span id="savedCount">0</span>
+
+</button>
+
+<button
+class="icon-btn"
+data-bs-toggle="modal"
+data-bs-target="#accountModal"
+aria-label="Account">
+
+<i class="fa-regular fa-user"></i>
+
+</button>
+
+</div>
+
+</div>
+</div>
+</nav>
+</header>
+
+
+<!-- MAIN -->
+
+<main id="home">
+
+
+<!-- HERO -->
+
+<section class="hero-wrap">
+
+<div class="container hero">
+
+<div class="hero-content">
+
+<span class="eyebrow">
+<i class="fa-solid fa-key"></i>
+YOUR NEXT CHAPTER STARTS HERE
+</span>
+
+<h1>
+Find Your<br>
+<span>Dream Property</span>
+</h1>
+
+<p>
+Buy, rent, or sell properties with trusted real estate experts.
+Discover a place that feels like home.
+</p>
+
+<div class="hero-tags">
+
+<span>
+<i class="fa-solid fa-shield-halved"></i>
+Verified listings
+</span>
+
+<span>
+<i class="fa-solid fa-handshake"></i>
+Trusted agents
+</span>
+
+</div>
+
+</div>
+
+<div class="hero-photo">
+
+<img
+src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&auto=format&fit=crop&q=85"
+alt="Modern luxury house with landscaped garden">
+
+</div>
+
+</div>
+
+
+<!-- PROPERTY SEARCH -->
+
+<div class="container search-panel">
+
+<div class="search-tabs" role="tablist" aria-label="Property purpose">
+
+<button class="purpose-tab active" data-purpose="Buy">Buy</button>
+
+<button class="purpose-tab" data-purpose="Rent">Rent</button>
+
+<button class="purpose-tab" data-purpose="Sell">Sell</button>
+
+</div>
+
+<form id="propertySearch" class="search-fields">
+
+<label>
+
+<span>
+<i class="fa-solid fa-location-dot"></i>
+Location
+</span>
+
+<input
+id="locationInput"
+type="search"
+placeholder="Enter city, area or locality">
+
+</label>
+
+<label>
+
+<span>
+<i class="fa-solid fa-house"></i>
+Property Type
+</span>
+
+<select id="typeInput">
+
+<option value="All">All Types</option>
+<option>House</option>
+<option>Apartment</option>
+<option>Villa</option>
+<option>Land</option>
+
+</select>
+
+</label>
+
+<label>
+
+<span>
+<i class="fa-solid fa-tag"></i>
+Price Range
+</span>
+
+<select id="priceInput">
+
+<option value="all">Min – Max</option>
+<option value="under1">Under M1,000,000</option>
+<option value="1to2">M1,000,000 – M2,000,000</option>
+<option value="over2">Over M2,000,000</option>
+
+</select>
+
+</label>
+
+<button class="btn-search" type="submit">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+Search
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- TRUST SECTION -->
+
+<section class="container trust-strip" id="about">
+
+<div>
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<b>Verified Listings</b>
+
+<span>Quality checked homes</span>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-house-circle-check"></i>
+
+<b>Wide Property Options</b>
+
+<span>More choices for you</span>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-location-crosshairs"></i>
+
+<b>Prime Locations</b>
+
+<span>Find your ideal area</span>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-headset"></i>
+
+<b>Expert Support</b>
+
+<span>Here when you need us</span>
+
+</div>
+
+</section>
+
+
+<!-- PROPERTIES -->
+
+<section class="container section" id="properties">
+
+<div class="section-heading">
+
+<div>
+
+<span class="eyebrow">HANDPICKED FOR YOU</span>
+
+<h2>Featured Properties</h2>
+
+</div>
+
+<button class="link-button" id="showAll">
+
+View All Properties
+<i class="fa-solid fa-arrow-right"></i>
+
+</button>
+
+</div>
+
+<div class="property-grid" id="propertyGrid"></div>
+
+<p id="noResults" class="no-results d-none">
+No properties match your search. Try changing the filters.
+</p>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="container services-section section" id="services">
+
+<div class="section-heading">
+
+<div>
+
+<span class="eyebrow">HOW WE CAN HELP</span>
+
+<h2>Our Services</h2>
+
+</div>
+
+</div>
+
+<div class="services-grid">
+
+<article>
+
+<i class="fa-solid fa-house"></i>
+
+<h3>Buy Property</h3>
+
+<p>Find your ideal home with expert guidance.</p>
+
+<a href="#properties">
+Explore homes
+<i class="fa-solid fa-arrow-right"></i>
+</a>
+
+</article>
+
+<article>
+
+<i class="fa-solid fa-key"></i>
+
+<h3>Rent Property</h3>
+
+<p>Get properties on rent that suit your needs.</p>
+
+<a href="#properties">
+Browse rentals
+<i class="fa-solid fa-arrow-right"></i>
+</a>
+
+</article>
+
+<article>
+
+<i class="fa-solid fa-handshake"></i>
+
+<h3>Sell Property</h3>
+
+<p>List and sell quickly with the right support.</p>
+
+<a href="#contact">
+List your property
+<i class="fa-solid fa-arrow-right"></i>
+</a>
+
+</article>
+
+<article>
+
+<i class="fa-solid fa-calculator"></i>
+
+<h3>Property Valuation</h3>
+
+<p>Know your property's estimated market value.</p>
+
+<a href="#contact">
+Request valuation
+<i class="fa-solid fa-arrow-right"></i>
+</a>
+
+</article>
+
+</div>
+
+</section>
+
+
+<!-- AGENTS -->
+
+<section class="container agents-section section" id="agents">
+
+<div class="section-heading">
+
+<div>
+
+<span class="eyebrow">PEOPLE WHO KNOW PROPERTY</span>
+
+<h2>Top Real Estate Agents</h2>
+
+</div>
+
+<a class="link-button" href="#contact">
+
+View All Agents
+<i class="fa-solid fa-arrow-right"></i>
+
+</a>
+
+</div>
+
+
+<div class="agent-grid">
+
+
+<article class="agent-card">
+
+<img
+src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=240&auto=format&fit=crop&q=80"
+alt="Portrait of Rahul Sharma">
+
+<div>
+
+<h3>Rahul Sharma</h3>
+
+<span>Property Consultant</span>
+
+<small>
+<i class="fa-solid fa-star"></i>
+4.9 (128)
+</small>
+
+</div>
+
+<a
+href="https://wa.me/26600000000?text=Hello%2C%20I%20would%20like%20to%20speak%20to%20an%20agent."
+aria-label="Contact Rahul on WhatsApp">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+</article>
+
+
+<article class="agent-card">
+
+<img
+src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=240&auto=format&fit=crop&q=80"
+alt="Portrait of Priya Mehta">
+
+<div>
+
+<h3>Priya Mehta</h3>
+
+<span>Senior Agent</span>
+
+<small>
+<i class="fa-solid fa-star"></i>
+4.8 (96)
+</small>
+
+</div>
+
+<a
+href="https://wa.me/26600000000?text=Hello%2C%20I%20would%20like%20to%20speak%20to%20an%20agent."
+aria-label="Contact Priya on WhatsApp">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+</article>
+
+
+<article class="agent-card">
+
+<img
+src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=240&auto=format&fit=crop&q=80"
+alt="Portrait of Aman Verma">
+
+<div>
+
+<h3>Aman Verma</h3>
+
+<span>Real Estate Advisor</span>
+
+<small>
+<i class="fa-solid fa-star"></i>
+4.9 (110)
+</small>
+
+</div>
+
+<a
+href="https://wa.me/26600000000?text=Hello%2C%20I%20would%20like%20to%20speak%20to%20an%20agent."
+aria-label="Contact Aman on WhatsApp">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+</article>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT CTA -->
+
+<section class="container contact-banner" id="contact">
+
+<div>
+
+<span class="eyebrow">LET'S FIND YOUR PLACE</span>
+
+<h2>Ready to make your next move?</h2>
+
+<p>
+Tell us what you're looking for and our property team can help you take the next step.
+</p>
+
+</div>
+
+<a
+class="btn btn-primary"
+href="https://wa.me/26600000000?text=Hello%20HomeEstate%2C%20I%20would%20like%20help%20with%20a%20property."
+target="_blank"
+rel="noopener">
+
+<i class="fa-brands fa-whatsapp"></i>
+Contact an Agent
+
+</a>
+
+</section>
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer class="footer" id="footer">
+
+<div class="container footer-grid">
+
+
+<!-- BRAND -->
+
+<div>
+
+<a class="footer-brand" href="#home">
+
+<i class="fa-solid fa-house-chimney"></i>
+HomeEstate
+
+</a>
+
+<p>
+Your trusted real estate partner.
+Buy, rent or sell properties with confidence.
+</p>
+
+</div>
+
+
+<!-- QUICK LINKS -->
+
+<div>
+
+<h3>Quick Links</h3>
+
+<a href="#home">Home</a>
+
+<a href="#properties">Properties</a>
+
+<a href="#agents">Agents</a>
+
+<a href="#services">Services</a>
+
+</div>
+
+
+<!-- PROPERTY TYPES -->
+
+<div>
+
+<h3>Property Type</h3>
+
+<a href="#properties">Apartments</a>
+
+<a href="#properties">Villas</a>
+
+<a href="#properties">Independent Houses</a>
+
+<a href="#properties">Plots & Land</a>
+
+</div>
+
+
+<!-- SOCIAL -->
+
+<div>
+
+<h3>Follow Us</h3>
+
+<div class="socials">
+
+<a href="#" aria-label="YouTube">
+<i class="fa-brands fa-youtube"></i>
+</a>
+
+<a href="#" aria-label="Instagram">
+<i class="fa-brands fa-instagram"></i>
+</a>
+
+<a href="#" aria-label="Facebook">
+<i class="fa-brands fa-facebook"></i>
+</a>
+
+<a href="#" aria-label="X">
+<i class="fa-brands fa-x-twitter"></i>
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- SPOTLIGHT CREDIT -->
+
+<div class="container spotlight-credit">
+
+<p class="spotlight-intro">
+Website designed & developed by
+</p>
+
+<p class="spotlight-brand">
+
+<a href="#home">
+
+SPOTLIGHT <span>(KHANARE)</span>
+
+</a>
+
+</p>
+
+<p class="spotlight-tagline">
+
+Digital Solutions · Web Development · Creative Design
+
+</p>
+
+</div>
+
+
+<!-- COPYRIGHT -->
+
+<div class="container copyright">
+
+<p class="mb-0">
+
+&copy; <span id="year"></span>
+HomeEstate.
+
+All rights reserved.
+
+</p>
+
+<p class="small mt-2 mb-0">
+
+Property Marketplace Platform
+
+</p>
+
+</div>
+
+</footer>
+
+
+<!-- WHATSAPP FLOAT -->
+
+<a
+class="whatsapp-float"
+href="https://wa.me/26658174686?text=Hello%20HomeEstate%2C%20I%20have%20a%20property%20enquiry."
+target="_blank"
+rel="noopener"
+aria-label="Chat with HomeEstate on WhatsApp">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+
+<!-- PROPERTY MODAL -->
+
+<div
+class="modal fade"
+id="propertyModal"
+tabindex="-1"
+aria-labelledby="propertyModalTitle"
+aria-hidden="true">
+
+<div class="modal-dialog modal-dialog-centered modal-lg">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h2 class="modal-title fs-5" id="propertyModalTitle">
+Property details
+</h2>
+
+<button
+class="btn-close"
+data-bs-dismiss="modal"
+aria-label="Close">
+
+</button>
+
+</div>
+
+<div class="modal-body" id="propertyModalBody"></div>
+
+<div class="modal-footer">
+
+<a
+id="propertyEnquiry"
+class="btn btn-primary"
+href="#"
+target="_blank"
+rel="noopener">
+
+<i class="fa-brands fa-whatsapp"></i>
+Enquire on WhatsApp
+
+</a>
+
+</div>
+
+</div>
+</div>
+</div>
+
+
+<!-- ACCOUNT MODAL -->
+
+<div
+class="modal fade"
+id="accountModal"
+tabindex="-1"
+aria-labelledby="accountTitle"
+aria-hidden="true">
+
+<div class="modal-dialog modal-dialog-centered">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h2 class="modal-title fs-5" id="accountTitle">
+HomeEstate Account
+</h2>
+
+<button
+class="btn-close"
+data-bs-dismiss="modal"
+aria-label="Close">
+
+</button>
+
+</div>
+
+<div class="modal-body">
+
+Customer accounts, saved searches and property alerts can be connected to a secure backend service.
+
+</div>
+
+</div>
+</div>
+</div>
+
+
+<!-- TOAST -->
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+
+<div class="toast" id="toast" role="status">
+
+<div class="toast-body" id="toastText">
+Saved property
+</div>
+
+</div>
+
+</div>
+
+
+<!-- SCRIPTS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/main.js"></script>
+
+
+<!-- AUTOMATIC COPYRIGHT YEAR -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const yearElement = document.getElementById("year");
+
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+    }
+
+});
+</script>
+
+</body>
+</html>
